@@ -1,0 +1,362 @@
+{
+  "version": "0.3.1",
+  "not_for_machine": true,
+  "source": "П45_091 from user",
+  "results": [
+    {
+      "source": "091-45.(2)66П ОБ-СБ ID51149.dxf",
+      "status": "CREATED",
+      "blocks": 3,
+      "instances": 4,
+      "notes": [
+        "ID51884: СП: ВНЕ РАМКИ, 3 внешних контуров, 0 внутренних замкнутых, 0 открытых; интервал 20 мм. Пунктир на отдельном слое НЕ ДЛЯ РЕЗКИ. Только 2D, не 3D. Высота по проекции — предварительно; проверить технологом.",
+        "ID51887: СП: ВНЕ РАМКИ, 2 внешних контуров, 0 внутренних замкнутых, 0 открытых; интервал 20 мм. Пунктир на отдельном слое НЕ ДЛЯ РЕЗКИ. Только 2D, не 3D. Высота по проекции — предварительно; проверить технологом."
+      ]
+    },
+    {
+      "source": "091-45.Т10.150 ID55319.dxf",
+      "status": "CREATED",
+      "blocks": 3,
+      "instances": 3,
+      "notes": [
+        "ID55425: СП: ВНЕ РАМКИ, 1 внешних контуров, 0 внутренних замкнутых, 0 открытых; интервал 20 мм. Пунктир на отдельном слое НЕ ДЛЯ РЕЗКИ. Только 2D, не 3D. Высота по проекции — предварительно; проверить технологом.",
+        "ID55424: СП: ВНЕ РАМКИ, 1 внешних контуров, 0 внутренних замкнутых, 2 открытых; интервал 20 мм. Пунктир на отдельном слое НЕ ДЛЯ РЕЗКИ. Только 2D, не 3D. Высота по проекции — предварительно; проверить технологом.",
+        "ID51889: СП: ВНЕ РАМКИ, 1 внешних контуров, 1 внутренних замкнутых, 0 открытых; интервал 20 мм. 1 составных самопересекающихся видов сохранены красным ТОЛЬКО ДЛЯ ПРОСМОТРА, НЕ ДЛЯ РЕЗКИ. Пунктир на отдельном слое НЕ ДЛЯ РЕЗКИ. Только 2D, не 3D. Высота по проекции — предварительно; проверить технологом."
+      ]
+    },
+    {
+      "source": "091-45.Т7.150 ID55455.dxf",
+      "status": "CREATED",
+      "blocks": 4,
+      "instances": 5,
+      "notes": [
+        "ID55425: СП: ВНЕ РАМКИ, 1 внешних контуров, 0 внутренних замкнутых, 0 открытых; интервал 20 мм. Пунктир на отдельном слое НЕ ДЛЯ РЕЗКИ. Только 2D, не 3D. Высота по проекции — предварительно; проверить технологом.",
+        "ID55445: СП: ВНЕ РАМКИ, 1 внешних контуров, 0 внутренних замкнутых, 3 открытых; интервал 20 мм. Пунктир на отдельном слое НЕ ДЛЯ РЕЗКИ. Только 2D, не 3D. Высота по проекции — предварительно; проверить технологом.",
+        "ID51889: СП: ВНЕ РАМКИ, 1 внешних контуров, 1 внутренних замкнутых, 0 открытых; интервал 20 мм. 1 составных самопересекающихся видов сохранены красным ТОЛЬКО ДЛЯ ПРОСМОТРА, НЕ ДЛЯ РЕЗКИ. Пунктир на отдельном слое НЕ ДЛЯ РЕЗКИ. Только 2D, не 3D. Высота по проекции — предварительно; проверить технологом."
+      ]
+    },
+    {
+      "source": "ДСП 16 мм 1060х416 ID51258.dxf",
+      "status": "SKIPPED",
+      "blocks": 0,
+      "instances": 0,
+      "notes": []
+    },
+    {
+      "source": "ППУ 16-20 30 мм 245х150 ID51960.dxf",
+      "status": "SKIPPED",
+      "blocks": 0,
+      "instances": 0,
+      "notes": []
+    },
+    {
+      "source": "СП ID51884.dxf",
+      "status": "SKIPPED",
+      "blocks": 0,
+      "instances": 0,
+      "notes": []
+    },
+    {
+      "source": "СП ID51887.dxf",
+      "status": "SKIPPED",
+      "blocks": 0,
+      "instances": 0,
+      "notes": []
+    },
+    {
+      "source": "СП ID51889.dxf",
+      "status": "SKIPPED",
+      "blocks": 0,
+      "instances": 0,
+      "notes": []
+    },
+    {
+      "source": "СП ID55424.dxf",
+      "status": "SKIPPED",
+      "blocks": 0,
+      "instances": 0,
+      "notes": []
+    },
+    {
+      "source": "СП ID55425.dxf",
+      "status": "SKIPPED",
+      "blocks": 0,
+      "instances": 0,
+      "notes": []
+    },
+    {
+      "source": "СП ID55445.dxf",
+      "status": "SKIPPED",
+      "blocks": 0,
+      "instances": 0,
+      "notes": []
+    }
+  ],
+  "sp": {
+    "51884": {
+      "mode": "OUTSIDE_SHEET",
+      "frame_layer": "Стандарт",
+      "frame_bounds": [
+        5.0,
+        5.0,
+        292.0,
+        205.0
+      ],
+      "closed_outside": 3,
+      "outer_cut_profiles": 3,
+      "compound_review_profiles": 0,
+      "nested_reference_loops": 0,
+      "detached_reference_loops": 0,
+      "internal_open_segments": 0,
+      "gap_mm": 20.0,
+      "geometries": [
+        {
+          "source_layer": "0",
+          "source_bounds": [
+            1515.661,
+            -944.379,
+            2515.833,
+            255.621
+          ],
+          "reference_only": false,
+          "review_only": false,
+          "root": 0
+        },
+        {
+          "source_layer": "0",
+          "source_bounds": [
+            2795.917,
+            427.452,
+            3995.917,
+            583.1
+          ],
+          "reference_only": false,
+          "review_only": false,
+          "root": 1
+        },
+        {
+          "source_layer": "0",
+          "source_bounds": [
+            1538.842,
+            427.772,
+            2516.546,
+            583.702
+          ],
+          "reference_only": false,
+          "review_only": false,
+          "root": 2
+        }
+      ],
+      "warnings": [
+        "All dashed features are display-only: no machining bridge or cut was created."
+      ]
+    },
+    "51887": {
+      "mode": "OUTSIDE_SHEET",
+      "frame_layer": "Стандарт",
+      "frame_bounds": [
+        5.0,
+        5.0,
+        292.0,
+        205.0
+      ],
+      "closed_outside": 2,
+      "outer_cut_profiles": 2,
+      "compound_review_profiles": 0,
+      "nested_reference_loops": 0,
+      "detached_reference_loops": 0,
+      "internal_open_segments": 0,
+      "gap_mm": 20.0,
+      "geometries": [
+        {
+          "source_layer": "основная",
+          "source_bounds": [
+            1354.84,
+            252.171,
+            2509.641,
+            349.369
+          ],
+          "reference_only": false,
+          "review_only": false,
+          "root": 0
+        },
+        {
+          "source_layer": "0",
+          "source_bounds": [
+            1182.69,
+            252.171,
+            1300.075,
+            349.369
+          ],
+          "reference_only": false,
+          "review_only": false,
+          "root": 1
+        }
+      ],
+      "warnings": [
+        "All dashed features are display-only: no machining bridge or cut was created."
+      ]
+    },
+    "51889": {
+      "mode": "OUTSIDE_SHEET",
+      "frame_layer": "Стандарт",
+      "frame_bounds": [
+        5.0,
+        5.0,
+        292.0,
+        205.0
+      ],
+      "closed_outside": 3,
+      "outer_cut_profiles": 1,
+      "compound_review_profiles": 1,
+      "nested_reference_loops": 1,
+      "detached_reference_loops": 0,
+      "internal_open_segments": 0,
+      "gap_mm": 20.0,
+      "geometries": [
+        {
+          "source_layer": "0",
+          "source_bounds": [
+            850.113,
+            231.857,
+            1920.113,
+            732.591
+          ],
+          "reference_only": false,
+          "review_only": false,
+          "root": 0
+        },
+        {
+          "source_layer": "0",
+          "source_bounds": [
+            2165.155,
+            231.554,
+            2487.308,
+            732.591
+          ],
+          "reference_only": true,
+          "review_only": true,
+          "root": 1
+        },
+        {
+          "source_layer": "0",
+          "source_bounds": [
+            2299.572,
+            543.42,
+            2347.414,
+            591.824
+          ],
+          "reference_only": true,
+          "review_only": false,
+          "root": 1
+        }
+      ],
+      "warnings": [
+        "Self-crossing compound outline preserved as ORIGINAL LINE/ARC bulges on NON-CUT review layer; technologist must approve before cutting.",
+        "All dashed features are display-only: no machining bridge or cut was created."
+      ]
+    },
+    "55424": {
+      "mode": "OUTSIDE_SHEET",
+      "frame_layer": "Стандарт",
+      "frame_bounds": [
+        5.0,
+        5.0,
+        292.0,
+        205.0
+      ],
+      "closed_outside": 1,
+      "outer_cut_profiles": 1,
+      "compound_review_profiles": 0,
+      "nested_reference_loops": 0,
+      "detached_reference_loops": 0,
+      "internal_open_segments": 2,
+      "gap_mm": 20.0,
+      "geometries": [
+        {
+          "source_layer": "основная",
+          "source_bounds": [
+            524.471,
+            128.083,
+            1480.832,
+            483.751
+          ],
+          "reference_only": false,
+          "review_only": false,
+          "root": 0
+        }
+      ],
+      "warnings": [
+        "All dashed features are display-only: no machining bridge or cut was created."
+      ]
+    },
+    "55425": {
+      "mode": "OUTSIDE_SHEET",
+      "frame_layer": "Стандарт",
+      "frame_bounds": [
+        5.0,
+        5.0,
+        292.0,
+        205.0
+      ],
+      "closed_outside": 1,
+      "outer_cut_profiles": 1,
+      "compound_review_profiles": 0,
+      "nested_reference_loops": 0,
+      "detached_reference_loops": 0,
+      "internal_open_segments": 0,
+      "gap_mm": 20.0,
+      "geometries": [
+        {
+          "source_layer": "основная",
+          "source_bounds": [
+            414.587,
+            173.097,
+            1034.587,
+            403.078
+          ],
+          "reference_only": false,
+          "review_only": false,
+          "root": 0
+        }
+      ],
+      "warnings": [
+        "All dashed features are display-only: no machining bridge or cut was created."
+      ]
+    },
+    "55445": {
+      "mode": "OUTSIDE_SHEET",
+      "frame_layer": "Стандарт",
+      "frame_bounds": [
+        5.0,
+        5.0,
+        292.0,
+        205.0
+      ],
+      "closed_outside": 1,
+      "outer_cut_profiles": 1,
+      "compound_review_profiles": 0,
+      "nested_reference_loops": 0,
+      "detached_reference_loops": 0,
+      "internal_open_segments": 3,
+      "gap_mm": 20.0,
+      "geometries": [
+        {
+          "source_layer": "основная",
+          "source_bounds": [
+            526.568,
+            15.893,
+            1951.929,
+            371.562
+          ],
+          "reference_only": false,
+          "review_only": false,
+          "root": 0
+        }
+      ],
+      "warnings": [
+        "All dashed features are display-only: no machining bridge or cut was created."
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "sp_reviewed_profiles": {
+    "55424": {
+      "approved": false,
+      "view_axis": "b",
+      "finished_height_mm": 355.668,
+      "layer": "основная",
+      "source_sha256": "976d56130d877fa9ec17f02d902e68b77b148608e2a5ed9c0e2e0bd7e9b5eac5"
+    },
+    "55425": {
+      "approved": false,
+      "view_axis": "b",
+      "finished_height_mm": 230.0,
+      "layer": "основная",
+      "source_sha256": "666703adb93443e833c5016bb3c0ee78be04bc6da719470da4b97b12472a9948"
+    },
+    "51889": {
+      "approved": false,
+      "view_axis": "a",
+      "finished_height_mm": 500.734,
+      "layer": "*",
+      "source_sha256": "13757902028088a904dbc12d8cad275038717029a850e23fe8b3745f1e465b8c"
+    }
+  }
+}

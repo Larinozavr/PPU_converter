@@ -1,0 +1,78 @@
+{
+  "ST 16_20 s10": {
+    "aci_color": 11,
+    "linetype": "Continuous"
+  },
+  "ST 25_37 s30": {
+    "aci_color": 13,
+    "linetype": "Continuous"
+  },
+  "SP": {
+    "aci_color": 54,
+    "linetype": "Continuous"
+  },
+  "S 20_12 s40": {
+    "aci_color": 124,
+    "linetype": "Continuous"
+  },
+  "HS 25_20 s40": {
+    "aci_color": 23,
+    "linetype": "Continuous"
+  },
+  "ST 16_20 s5": {
+    "aci_color": 31,
+    "linetype": "Continuous"
+  },
+  "HR 30_20 s35": {
+    "aci_color": 76,
+    "linetype": "Continuous"
+  },
+  "ST 16_20 s30": {
+    "aci_color": 200,
+    "linetype": "Continuous"
+  },
+  "ST 16_20 s20": {
+    "aci_color": 151,
+    "linetype": "Continuous"
+  },
+  "ST 16_20 s40": {
+    "aci_color": 190,
+    "linetype": "Continuous"
+  },
+  "ST 25_37 s40": {
+    "aci_color": 53,
+    "linetype": "Continuous"
+  },
+  "S 20_12 s20": {
+    "aci_color": 112,
+    "linetype": "Continuous"
+  },
+  "S 20_12 s30": {
+    "aci_color": 132,
+    "linetype": "Continuous"
+  },
+  "S 20_12 s10": {
+    "aci_color": 120,
+    "linetype": "Continuous"
+  },
+  "ST 16_20 s15": {
+    "aci_color": 133,
+    "linetype": "Continuous"
+  },
+  "ST 25_37 s20": {
+    "aci_color": 63,
+    "linetype": "Continuous"
+  },
+  "Размерный ППУ": {
+    "aci_color": 181,
+    "linetype": "Continuous"
+  },
+  "Узел_сборка_комплектация": {
+    "aci_color": 150,
+    "linetype": "DASHED"
+  },
+  "Разделители": {
+    "aci_color": 1,
+    "linetype": "DASHDOT"
+  }
+}
